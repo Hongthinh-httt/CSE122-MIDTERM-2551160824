@@ -1,1 +1,362 @@
-/* Bài thi CSE122: viết CSS tại đây. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial;
+    color: #202936;
+    background: white;
+}
+
+/* dau trang */
+header {
+    background: white;
+    padding: 15px 0;
+}
+
+.menu {
+    width: 82%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    width: 160px;
+}
+
+.nav a {
+    color: #202936;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.nav a:hover {
+    color: saddlebrown;
+}
+
+.nutgio {
+    text-decoration: none;
+    color: #4a240f;
+    border: 1px solid lightgray;
+    border-radius: 7px;
+    padding: 10px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+#soluonggio {
+    background: saddlebrown;
+    color: white;
+    padding: 3px 7px;
+    border-radius: 15px;
+}
+
+/* banner */
+.banner {
+    background-image: url("../assets/images/banner.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 75px 0;
+    color: white;
+}
+
+.noidungbanner {
+    width: 82%;
+    margin: auto;
+}
+
+.banner h1 {
+    font-size: 36px;
+    width: 480px;
+    max-width: 100%;
+}
+
+.banner p {
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.banner a {
+    background: saddlebrown;
+    color: white;
+    padding: 13px 18px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+/* thuc don */
+.thucdon {
+    padding: 30px 0;
+    background: white;
+}
+
+.thucdon h2 {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 30px;
+}
+
+.danhsach {
+    width: 82%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.sanpham {
+    background: white;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    padding: 16px;
+}
+
+.sanpham img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+}
+
+.sanpham h3 {
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.sanpham p {
+    color: #687587;
+    font-size: 14px;
+}
+
+.sanpham .gia {
+    color: saddlebrown;
+    font-size: 19px;
+    margin-top: 15px;
+}
+
+.sanpham button {
+    width: 100%;
+    background: saddlebrown;
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.sanpham button:hover {
+    background: peru;
+}
+
+/* gio hang */
+.dathang {
+    background: #fff7ef;
+    padding: 25px 9%;
+    display: flex;
+    gap: 20px;
+}
+
+.giohang {
+    width: 65%;
+    background: white;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    padding: 20px;
+    overflow-x: auto;
+}
+
+.thongtin {
+    width: 35%;
+    background: white;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.giohang h2,
+.thongtin h2 {
+    font-size: 20px;
+    color: #4a240f;
+    margin-top: 0;
+}
+
+/* bang gio hang */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+th {
+    background: #eef1f4;
+    padding: 12px 5px;
+    text-align: left;
+}
+
+td {
+    padding: 12px 5px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+td img {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+    vertical-align: middle;
+    margin-right: 8px;
+}
+
+td button {
+    border: 1px solid lightgray;
+    background: white;
+    padding: 4px 8px;
+    cursor: pointer;
+}
+
+td .nutxoa {
+    color: red;
+    border: none;
+}
+
+.cuoigio {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.cuoigio h3 {
+    font-size: 16px;
+}
+
+#tongtien {
+    color: saddlebrown;
+}
+
+#xoagio {
+    background: white;
+    border: 1px solid gray;
+    padding: 6px;
+    cursor: pointer;
+}
+
+/* form */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 12px;
+    margin-bottom: 5px;
+}
+
+input {
+    padding: 12px;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+    width: 100%;
+}
+
+form button {
+    background: saddlebrown;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 13px;
+    margin-top: 15px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* cuoi trang */
+footer {
+    background: #48240f;
+    color: white;
+    padding: 25px 9%;
+}
+
+.noidungfooter {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.noidungfooter div {
+    width: 33%;
+}
+
+footer h3 {
+    font-size: 15px;
+}
+
+footer p {
+    font-size: 12px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+footer hr {
+    border: none;
+    border-top: 1px solid #76513b;
+    margin-top: 20px;
+}
+
+.banquyen {
+    text-align: center;
+}
+
+/* dien thoai */
+@media (max-width: 768px) {
+    .menu {
+        width: 95%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .banner {
+        padding: 40px 20px;
+    }
+
+    .noidungbanner {
+        width: 100%;
+    }
+
+    .banner h1 {
+        font-size: 28px;
+    }
+
+    .danhsach {
+        grid-template-columns: 1fr;
+        width: 90%;
+    }
+
+    .dathang {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .giohang,
+    .thongtin {
+        width: 100%;
+    }
+
+    .noidungfooter {
+        flex-direction: column;
+    }
+
+    .noidungfooter div {
+        width: 100%;
+    }
+}
